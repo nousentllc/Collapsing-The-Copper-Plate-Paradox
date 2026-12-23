@@ -1,5 +1,33 @@
 # Collapsing the Copper-Plate Paradox
 
+## Research guide
+
+Reviewed 23 December 2026 · [Source revision e429456e1](https://github.com/nousentllc/Collapsing-The-Copper-Plate-Paradox/tree/e429456e111a07e2098571e24ba5cb6f06857899)
+
+### Manuscript and publication
+
+[Collapsing the Copper-Plate Paradox](Collapsing_Copper_Plate_Paradox.tex) is available as manuscript source. The [catalog](docs/ARTIFACT_CATALOG.md) records the gap in compiled coverage.
+
+### Findings and implications
+
+Aggregate adequacy can coexist with local scarcity when transfers bind. The proposed comparison values the next MW where it can relieve the constraint.
+
+### Verification and Lean coverage
+
+The manuscript relates system and subregional signals using an optimal power flow framework. This repository contains no Lean proof files.
+
+### Negative results and counterexamples
+
+A system-wide surplus cannot certify usable headroom in an import-constrained zone.
+
+### Open questions
+
+How do the rankings change as a seasonal transfer constraint tightens?
+
+### Versions and reproduction
+
+Compare the unconstrained case and the subregional case at identical demand, generation and outage assumptions. [Recorded file identities](docs/artifact-manifest-2026-12-13.json)
+
 ## Manuscripts and preservation · December 13, 2026
 
 [Manuscript and PDF catalog](docs/ARTIFACT_CATALOG.md) · [File identities and compilation gaps](docs/artifact-manifest-2026-12-13.json).
@@ -8,9 +36,9 @@ The committed manuscript sources are indexed with their exact identities. A fres
 
 ### UEVF/ASCDE and an OPF-Consistent Fix for MISO's Two-Tier PRA Signals
 
-[![Status](https://img.shields.io/badge/Status-Protocol_Active-success.svg)]()
-[![Reproducibility](https://img.shields.io/badge/Annex_E-Compliant-blue.svg)]()
-[![License](https://img.shields.io/badge/License-MIT-green.svg)]()
+![Status](https://img.shields.io/badge/Status-Protocol_Active-success.svg)
+![Reproducibility](https://img.shields.io/badge/Annex_E-Compliant-blue.svg)
+![License](https://img.shields.io/badge/License-MIT-green.svg)
 
 **Author:** Justin Candler  
 **Contact:** [Nousentllc@gmail.com](mailto:Nousentllc@gmail.com)  
